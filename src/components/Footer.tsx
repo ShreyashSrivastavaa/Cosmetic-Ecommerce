@@ -1,4 +1,4 @@
-// UpscaleTechSolutions Footer Component
+// UpscaleTechSolutions Footer Component - Aura Luxe Organic Beauty Theme
 import React from 'react';
 import { Sparkles, Mail } from 'lucide-react';
 
@@ -6,7 +6,7 @@ interface FooterProps {
   onNavigate: (view: string, param?: string) => void;
 }
 
-// Custom Brand SVG Icons for zero-dependency reliability
+// Custom Brand SVG Icons
 const LinkedinIcon: React.FC<{ size?: number; color?: string }> = ({ size = 19, color = 'currentColor' }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ display: 'block' }}>
     <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
@@ -37,16 +37,17 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   return (
     <footer
       style={{
-        backgroundColor: 'var(--plum-dark)',
-        color: '#FAF7F2',
+        background: 'linear-gradient(135deg, #F5F1E8 0%, #FAF8F3 100%)',
+        color: '#2C2420',
         paddingTop: '4.5rem',
         paddingBottom: '2.5rem',
-        borderTop: '1px solid rgba(255, 255, 255, 0.1)',
+        borderTop: '3px solid #D4AF37',
+        boxShadow: '0 -4px 12px rgba(44, 36, 32, 0.03)',
         fontFamily: 'var(--font-sans)'
       }}
     >
       <div className="container" style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem' }}>
-        {/* Main 3-Column Layout matching Website Theme */}
+        {/* Main 3-Column Layout matching Specifications */}
         <div
           style={{
             display: 'grid',
@@ -64,22 +65,22 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   width: '42px',
                   height: '42px',
                   borderRadius: '12px',
-                  background: 'var(--gold-gradient)',
+                  background: 'linear-gradient(135deg, #D4AF37 0%, #F5D77F 50%, #B8860B 100%)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  boxShadow: 'var(--shadow-gold)',
-                  color: 'var(--plum-dark)'
+                  boxShadow: '0 4px 12px rgba(212, 175, 55, 0.25)',
+                  color: '#2C2420'
                 }}
               >
-                <Sparkles size={22} style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.2))' }} />
+                <Sparkles size={22} style={{ filter: 'drop-shadow(0 1px 1px rgba(0,0,0,0.15))' }} />
               </div>
               <span
                 style={{
-                  color: '#FAF7F2',
+                  color: '#2C2420',
                   fontSize: '1.45rem',
                   fontWeight: 700,
-                  letterSpacing: '0.02em',
+                  letterSpacing: '0.01em',
                   fontFamily: 'var(--font-serif)'
                 }}
               >
@@ -91,7 +92,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <p
               style={{
                 fontSize: '0.92rem',
-                color: 'rgba(250, 247, 242, 0.75)',
+                color: '#2C2420',
                 lineHeight: 1.65,
                 marginBottom: '1.75rem',
                 fontWeight: 400,
@@ -109,30 +110,30 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
                 style={{
-                  width: '42px',
-                  height: '42px',
-                  borderRadius: '10px',
-                  backgroundColor: 'rgba(255, 255, 255, 0.06)',
-                  border: '1px solid rgba(255, 255, 255, 0.15)',
+                  width: '40px',
+                  height: '40px',
+                  borderRadius: '50%',
+                  backgroundColor: 'transparent',
+                  border: '1.5px solid #D4AF37',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#FAF7F2',
-                  transition: 'all 0.25s ease',
+                  color: '#D4AF37',
+                  transition: 'all 0.3s ease',
                   textDecoration: 'none'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = 'rgba(197, 155, 39, 0.2)';
-                  e.currentTarget.style.borderColor = 'var(--accent-gold)';
-                  e.currentTarget.style.color = 'var(--accent-gold)';
+                  e.currentTarget.style.backgroundColor = '#D4AF37';
+                  e.currentTarget.style.color = '#F5F1E8';
+                  e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.06)';
-                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.15)';
-                  e.currentTarget.style.color = '#FAF7F2';
+                  e.currentTarget.style.backgroundColor = 'transparent';
+                  e.currentTarget.style.color = '#D4AF37';
+                  e.currentTarget.style.transform = 'none';
                 }}
               >
-                <LinkedinIcon size={19} />
+                <LinkedinIcon size={18} />
               </a>
 
               <a
@@ -141,30 +142,30 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 rel="noopener noreferrer"
                 aria-label="X (Twitter)"
                 style={{
-                  width: '42px',
-                  height: '42px',
-                  borderRadius: '10px',
-                  backgroundColor: 'rgba(255, 255, 255, 0.06)',
-                  border: '1px solid rgba(255, 255, 255, 0.15)',
+                  width: '40px',
+                  height: '40px',
+                  borderRadius: '50%',
+                  backgroundColor: 'transparent',
+                  border: '1.5px solid #D4AF37',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#FAF7F2',
-                  transition: 'all 0.25s ease',
+                  color: '#D4AF37',
+                  transition: 'all 0.3s ease',
                   textDecoration: 'none'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = 'rgba(197, 155, 39, 0.2)';
-                  e.currentTarget.style.borderColor = 'var(--accent-gold)';
-                  e.currentTarget.style.color = 'var(--accent-gold)';
+                  e.currentTarget.style.backgroundColor = '#D4AF37';
+                  e.currentTarget.style.color = '#F5F1E8';
+                  e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.06)';
-                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.15)';
-                  e.currentTarget.style.color = '#FAF7F2';
+                  e.currentTarget.style.backgroundColor = 'transparent';
+                  e.currentTarget.style.color = '#D4AF37';
+                  e.currentTarget.style.transform = 'none';
                 }}
               >
-                <XIcon size={17} color="currentColor" />
+                <XIcon size={16} color="currentColor" />
               </a>
 
               <a
@@ -173,30 +174,30 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 rel="noopener noreferrer"
                 aria-label="GitHub"
                 style={{
-                  width: '42px',
-                  height: '42px',
-                  borderRadius: '10px',
-                  backgroundColor: 'rgba(255, 255, 255, 0.06)',
-                  border: '1px solid rgba(255, 255, 255, 0.15)',
+                  width: '40px',
+                  height: '40px',
+                  borderRadius: '50%',
+                  backgroundColor: 'transparent',
+                  border: '1.5px solid #D4AF37',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#FAF7F2',
-                  transition: 'all 0.25s ease',
+                  color: '#D4AF37',
+                  transition: 'all 0.3s ease',
                   textDecoration: 'none'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = 'rgba(197, 155, 39, 0.2)';
-                  e.currentTarget.style.borderColor = 'var(--accent-gold)';
-                  e.currentTarget.style.color = 'var(--accent-gold)';
+                  e.currentTarget.style.backgroundColor = '#D4AF37';
+                  e.currentTarget.style.color = '#F5F1E8';
+                  e.currentTarget.style.transform = 'translateY(-2px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.06)';
-                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.15)';
-                  e.currentTarget.style.color = '#FAF7F2';
+                  e.currentTarget.style.backgroundColor = 'transparent';
+                  e.currentTarget.style.color = '#D4AF37';
+                  e.currentTarget.style.transform = 'none';
                 }}
               >
-                <GithubIcon size={19} />
+                <GithubIcon size={18} />
               </a>
             </div>
           </div>
@@ -205,10 +206,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <div>
             <h3
               style={{
-                color: 'var(--accent-gold)',
-                fontSize: '0.85rem',
+                color: '#D4AF37',
+                fontSize: '0.88rem',
                 fontWeight: 700,
-                letterSpacing: '0.12em',
+                letterSpacing: '0.1em',
                 textTransform: 'uppercase',
                 marginBottom: '1.35rem',
                 fontFamily: 'var(--font-serif)'
@@ -242,15 +243,22 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                       background: 'none',
                       border: 'none',
                       padding: 0,
-                      color: 'rgba(250, 247, 242, 0.75)',
+                      color: '#2C2420',
                       cursor: 'pointer',
                       fontSize: '0.92rem',
                       fontFamily: 'inherit',
-                      transition: 'color 0.2s ease',
-                      textAlign: 'left'
+                      transition: 'all 0.25s ease',
+                      textAlign: 'left',
+                      position: 'relative'
                     }}
-                    onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--accent-gold)')}
-                    onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(250, 247, 242, 0.75)')}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.color = '#D4AF37';
+                      e.currentTarget.style.textDecoration = 'underline';
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.color = '#2C2420';
+                      e.currentTarget.style.textDecoration = 'none';
+                    }}
                   >
                     {item.label}
                   </button>
@@ -263,10 +271,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <div>
             <h3
               style={{
-                color: 'var(--accent-gold)',
-                fontSize: '0.85rem',
+                color: '#D4AF37',
+                fontSize: '0.88rem',
                 fontWeight: 700,
-                letterSpacing: '0.12em',
+                letterSpacing: '0.1em',
                 textTransform: 'uppercase',
                 marginBottom: '1.35rem',
                 fontFamily: 'var(--font-serif)'
@@ -299,15 +307,21 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                       background: 'none',
                       border: 'none',
                       padding: 0,
-                      color: 'rgba(250, 247, 242, 0.75)',
+                      color: '#2C2420',
                       cursor: 'pointer',
                       fontSize: '0.92rem',
                       fontFamily: 'inherit',
-                      transition: 'color 0.2s ease',
+                      transition: 'all 0.25s ease',
                       textAlign: 'left'
                     }}
-                    onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--accent-gold)')}
-                    onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(250, 247, 242, 0.75)')}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.color = '#D4AF37';
+                      e.currentTarget.style.textDecoration = 'underline';
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.color = '#2C2420';
+                      e.currentTarget.style.textDecoration = 'none';
+                    }}
                   >
                     {service}
                   </button>
@@ -317,34 +331,41 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
         </div>
 
-        {/* Divider Line & Bottom Bar matching Website Theme */}
+        {/* Divider Line & Bottom Bar */}
         <div
           style={{
-            borderTop: '1px solid rgba(255, 255, 255, 0.1)',
+            borderTop: '1px solid rgba(212, 175, 55, 0.25)',
             paddingTop: '1.75rem',
             display: 'flex',
             alignItems: 'center',
             flexWrap: 'wrap',
             gap: '0.35rem',
             fontSize: '0.9rem',
-            color: 'rgba(250, 247, 242, 0.7)'
+            color: '#2C2420'
           }}
         >
           <span>© 2026</span>
-          <strong style={{ color: '#FAF7F2', fontWeight: 700, marginLeft: '0.25rem', fontFamily: 'var(--font-serif)' }}>UpscaleTechSolutions</strong>
+          <strong style={{ color: '#2C2420', fontWeight: 700, marginLeft: '0.25rem', fontFamily: 'var(--font-serif)' }}>UpscaleTechSolutions</strong>
           <span>. All rights reserved.</span>
-          <span style={{ margin: '0 0.35rem', color: 'rgba(250, 247, 242, 0.3)' }}>•</span>
+          <span style={{ margin: '0 0.35rem', color: '#D4AF37' }}>•</span>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
-            <Mail size={16} style={{ color: 'var(--accent-gold)' }} />
+            <Mail size={16} style={{ color: '#D4AF37' }} />
             <a
               href="mailto:upscaletechsolution@gmail.com"
               style={{
-                color: 'var(--accent-gold)',
+                color: '#D4AF37',
+                fontWeight: 600,
                 textDecoration: 'none',
                 transition: 'color 0.2s ease'
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.textDecoration = 'underline')}
-              onMouseLeave={(e) => (e.currentTarget.style.textDecoration = 'none')}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.color = '#2C2420';
+                e.currentTarget.style.textDecoration = 'underline';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.color = '#D4AF37';
+                e.currentTarget.style.textDecoration = 'none';
+              }}
             >
               upscaletechsolution@gmail.com
             </a>
