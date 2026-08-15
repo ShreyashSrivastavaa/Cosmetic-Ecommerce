@@ -1,0 +1,340 @@
+// UpscaleTechSolutions Footer Component
+import React from 'react';
+import { Sparkles, Linkedin, Github, Mail } from 'lucide-react';
+
+interface FooterProps {
+  onNavigate: (view: string, param?: string) => void;
+}
+
+// Custom X (Twitter) Icon Component for accurate brand logo
+const XIcon: React.FC<{ size?: number; color?: string }> = ({ size = 18, color = 'currentColor' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill={color} style={{ display: 'block' }}>
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
+
+export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
+  const handleNavClick = (view: string, param?: string) => {
+    onNavigate(view, param);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <footer
+      style={{
+        backgroundColor: '#06080d',
+        color: '#94a3b8',
+        paddingTop: '4.5rem',
+        paddingBottom: '2.5rem',
+        borderTop: '1px solid rgba(255, 255, 255, 0.06)',
+        fontFamily: 'Inter, system-ui, -apple-system, sans-serif'
+      }}
+    >
+      <div className="container" style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1.5rem' }}>
+        {/* Main 3-Column Layout matching Screenshot 1 */}
+        <div
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+            gap: '3rem',
+            paddingBottom: '3.5rem'
+          }}
+        >
+          {/* Column 1: Logo, Description & Social Icons */}
+          <div style={{ flex: '1 1 340px', maxWidth: '440px' }}>
+            {/* Logo Badge */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', marginBottom: '1.25rem' }}>
+              <div
+                style={{
+                  width: '42px',
+                  height: '42px',
+                  borderRadius: '12px',
+                  background: 'linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #ec4899 100%)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justify-content: 'center',
+                  boxShadow: '0 0 20px rgba(168, 85, 247, 0.4)',
+                  color: '#ffffff'
+                }}
+              >
+                <Sparkles size={22} style={{ filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.3))' }} />
+              </div>
+              <span
+                style={{
+                  color: '#ffffff',
+                  fontSize: '1.45rem',
+                  fontWeight: 700,
+                  letterSpacing: '-0.02em',
+                  fontFamily: 'system-ui, -apple-system, sans-serif'
+                }}
+              >
+                UpscaleTechSolutions
+              </span>
+            </div>
+
+            {/* Description */}
+            <p
+              style={{
+                fontSize: '0.92rem',
+                color: '#94a3b8',
+                lineHeight: 1.65,
+                marginBottom: '1.75rem',
+                fontWeight: 400,
+                maxWidth: '380px'
+              }}
+            >
+              Building modern web experiences, autonomous agentic AI systems, and digital process automation for ambitious enterprises worldwide.
+            </p>
+
+            {/* Social Media Buttons */}
+            <div style={{ display: 'flex', gap: '0.85rem', alignItems: 'center' }}>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                style={{
+                  width: '42px',
+                  height: '42px',
+                  borderRadius: '10px',
+                  backgroundColor: 'rgba(255, 255, 255, 0.04)',
+                  border: '1px solid rgba(255, 255, 255, 0.1)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justify-content: 'center',
+                  color: '#cbd5e1',
+                  transition: 'all 0.25s ease',
+                  textDecoration: 'none'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+                  e.currentTarget.style.borderColor = '#a855f7';
+                  e.currentTarget.style.color = '#ffffff';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.04)';
+                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+                  e.currentTarget.style.color = '#cbd5e1';
+                }}
+              >
+                <Linkedin size={19} />
+              </a>
+
+              <a
+                href="https://x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X (Twitter)"
+                style={{
+                  width: '42px',
+                  height: '42px',
+                  borderRadius: '10px',
+                  backgroundColor: 'rgba(255, 255, 255, 0.04)',
+                  border: '1px solid rgba(255, 255, 255, 0.1)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justify-content: 'center',
+                  color: '#cbd5e1',
+                  transition: 'all 0.25s ease',
+                  textDecoration: 'none'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+                  e.currentTarget.style.borderColor = '#a855f7';
+                  e.currentTarget.style.color = '#ffffff';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.04)';
+                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+                  e.currentTarget.style.color = '#cbd5e1';
+                }}
+              >
+                <XIcon size={17} color="currentColor" />
+              </a>
+
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                style={{
+                  width: '42px',
+                  height: '42px',
+                  borderRadius: '10px',
+                  backgroundColor: 'rgba(255, 255, 255, 0.04)',
+                  border: '1px solid rgba(255, 255, 255, 0.1)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justify-content: 'center',
+                  color: '#cbd5e1',
+                  transition: 'all 0.25s ease',
+                  textDecoration: 'none'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+                  e.currentTarget.style.borderColor = '#a855f7';
+                  e.currentTarget.style.color = '#ffffff';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.04)';
+                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+                  e.currentTarget.style.color = '#cbd5e1';
+                }}
+              >
+                <Github size={19} />
+              </a>
+            </div>
+          </div>
+
+          {/* Column 2: NAVIGATION */}
+          <div>
+            <h3
+              style={{
+                color: '#ffffff',
+                fontSize: '0.85rem',
+                fontWeight: 700,
+                letterSpacing: '0.08em',
+                textTransform: 'uppercase',
+                marginBottom: '1.35rem'
+              }}
+            >
+              NAVIGATION
+            </h3>
+            <ul
+              style={{
+                listStyle: 'none',
+                padding: 0,
+                margin: 0,
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '0.75rem',
+                fontSize: '0.92rem'
+              }}
+            >
+              {[
+                { label: 'Home', view: 'home' },
+                { label: 'Services', view: 'catalog' },
+                { label: 'Portfolio', view: 'catalog' },
+                { label: 'About Us', view: 'about' },
+                { label: 'Blog', view: 'blog' },
+                { label: 'Contact', view: 'contact' }
+              ].map((item) => (
+                <li key={item.label}>
+                  <button
+                    onClick={() => handleNavClick(item.view)}
+                    style={{
+                      background: 'none',
+                      border: 'none',
+                      padding: 0,
+                      color: '#94a3b8',
+                      cursor: 'pointer',
+                      fontSize: '0.92rem',
+                      fontFamily: 'inherit',
+                      transition: 'color 0.2s ease',
+                      textAlign: 'left'
+                    }}
+                    onMouseEnter={(e) => (e.currentTarget.style.color = '#60a5fa')}
+                    onMouseLeave={(e) => (e.currentTarget.style.color = '#94a3b8')}
+                  >
+                    {item.label}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 3: SERVICES */}
+          <div>
+            <h3
+              style={{
+                color: '#ffffff',
+                fontSize: '0.85rem',
+                fontWeight: 700,
+                letterSpacing: '0.08em',
+                textTransform: 'uppercase',
+                marginBottom: '1.35rem'
+              }}
+            >
+              SERVICES
+            </h3>
+            <ul
+              style={{
+                listStyle: 'none',
+                padding: 0,
+                margin: 0,
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '0.75rem',
+                fontSize: '0.92rem'
+              }}
+            >
+              {[
+                'AI Automation',
+                'Web Design & Development',
+                'Agentic AI Systems',
+                'AI Strategy & Consulting',
+                'Maintenance & Support'
+              ].map((service) => (
+                <li key={service}>
+                  <button
+                    onClick={() => handleNavClick('catalog')}
+                    style={{
+                      background: 'none',
+                      border: 'none',
+                      padding: 0,
+                      color: '#94a3b8',
+                      cursor: 'pointer',
+                      fontSize: '0.92rem',
+                      fontFamily: 'inherit',
+                      transition: 'color 0.2s ease',
+                      textAlign: 'left'
+                    }}
+                    onMouseEnter={(e) => (e.currentTarget.style.color = '#60a5fa')}
+                    onMouseLeave={(e) => (e.currentTarget.style.color = '#94a3b8')}
+                  >
+                    {service}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        {/* Divider Line & Bottom Bar matching Screenshot 2 */}
+        <div
+          style={{
+            borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+            paddingTop: '1.75rem',
+            display: 'flex',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            gap: '0.5rem',
+            fontSize: '0.9rem',
+            color: '#94a3b8'
+          }}
+        >
+          <span>© 2026 </span>
+          <strong style={{ color: '#ffffff', fontWeight: 700 }}>UpscaleTechSolutions</strong>
+          <span>. All rights reserved.</span>
+          <span style={{ margin: '0 0.35rem', color: '#64748b' }}>•</span>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
+            <Mail size={16} style={{ color: '#60a5fa' }} />
+            <a
+              href="mailto:upscaletechsolution@gmail.com"
+              style={{
+                color: '#60a5fa',
+                textDecoration: 'none',
+                transition: 'color 0.2s ease'
+              }}
+              onMouseEnter={(e) => (e.currentTarget.style.textDecoration = 'underline')}
+              onMouseLeave={(e) => (e.currentTarget.style.textDecoration = 'none')}
+            >
+              upscaletechsolution@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
